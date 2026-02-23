@@ -101,4 +101,9 @@ class User extends Authenticatable
             ->withTimestamps();
     }
 
+    public function isAdmin(): bool
+    {
+        return (bool) ($this->is_admin ?? false);
+    }
+
 }

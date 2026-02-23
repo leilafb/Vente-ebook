@@ -14,7 +14,7 @@ const props = defineProps({
     <header class="bg-white border-b border-gray-100">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         <div class="flex items-center gap-6">
-          <Link :href="route('home')" class="font-extrabold tracking-tight text-gray-900">
+          <Link :href="route('ebooks.index')" class="font-extrabold tracking-tight text-gray-900">
             Vente eBooks
           </Link>
 
